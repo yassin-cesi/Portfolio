@@ -9,11 +9,9 @@ async function loadProfile() {
 
     photo.src = p.photoUrl || "doc/pp_profile.png";
 
-    const nameTarget = document.querySelector(".profile-info h2");
-    if (nameTarget && p.fullName) nameTarget.textContent = `À propos de moi`;
 
     const subtitle = document.getElementById("about-subtitle");
-    if (subtitle && p.subtitle) subtitle.textContent = `${p.fullName} — ${p.subtitle}`.replace(" — ", " — ");
+        if (subtitle && p.subtitle) subtitle.textContent = `${p.fullName} — ${p.subtitle}`;
 
     const status = document.getElementById("about-status");
     if (status) {
