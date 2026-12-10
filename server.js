@@ -9,8 +9,12 @@ const languageRoutes = require("./app/routes/LanguageRoutes.js");
 const typeRoutes = require("./app/routes/TypeRoutes.js");
 const authRoutes = require("./app/routes/AuthRoutes.js");
 const messageRoutes = require("./app/routes/MessageRoutes.js");
+const profileRoutes = require("./app/routes/ProfileRoutes.js");   
 
 const app = express();
+app.set("trust proxy", 1);                                        
+
+
 
 // 1. Sécurité Helmet (autorise les ressources cross-origin pour le chargement des images/assets)
 app.use(
@@ -39,6 +43,7 @@ app.use("/api/types", typeRoutes);
 app.use("/api/languages", languageRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/messages", messageRoutes);
+app.use("/api/profile", profileRoutes); 
 
 // 4. Service des fichiers statiques (Images)
 app.use("/images", express.static(path.join(__dirname, "public/images")));
