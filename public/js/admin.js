@@ -24,6 +24,7 @@ function switchTab(tabId, event) {
 
   if (tabId === "messages") fetchMessages();
   else if (tabId === "add-project") fetchAdminProjects();
+  else if (tabId === "profile") fetchProfile(); 
 }
 
 async function fetchMessages() {

@@ -70,11 +70,7 @@
       <section class="about-card">
         <!-- En-tête du profil -->
         <div class="profile-header">
-          <img
-            src="doc/pp_profile.png"
-            alt="Yassin RIAHI"
-            class="profile-avatar"
-          />
+          <img src="doc/pp_profile.png" alt="Yassin RIAHI" class="profile-avatar" id="about-photo" />
           <div class="profile-info">
             <h2>À propos de moi</h2>
             <p class="subtitle">
@@ -92,7 +88,7 @@
         <!-- Grille principale à 2 colonnes -->
         <div class="about-grid">
           <!-- Colonne Gauche : Parcours -->
-          <div class="about-bio">
+          <div class="about-bio" id="about-bio">
             <h2>Mon Parcours</h2>
             <p>
               Je suis un jeune développeur web autodidacte et passionné. En
@@ -113,7 +109,7 @@
               <a
                 href="../../doc/CV_YASSIN_RIAHI.docx"
                 target="_blank"
-                class="btn-secondary"
+                class="btn-secondary" id="about-cv"
               >
                 Télécharger mon CV</a
               >
@@ -123,24 +119,24 @@
                 href="https://github.com/yassin-cesi"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn-primary"
+                class="btn-primary" id="about-github"
                 >Mon Github <i class="fa-brands fa-github"></i
               ></a>
               <a
                 href="https://www.linkedin.com/in/yassin-riahi-2125171b4/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn-secondary"
+                class="btn-secondary" id="about-linkedin"
                 >Mon Linkedin <i class="fa-brands fa-linkedin"></i
               ></a>
             </div>
           </div>
 
           <!-- Colonne Droite : Compétences (Intégrées directement sans sous-carte) -->
-          <div class="about-skills">
+          <div class="about-skills" >
             <h2>Compétences</h2>
-
-            <!-- Languages & Core -->
+<div id="skills-container">
+<!-- Languages & Core -->
             <div class="skills-category">
               <h3>Languages & Core</h3>
               <div class="skills-grid">
@@ -296,6 +292,8 @@
                 </div>
               </div>
             </div>
+</div>
+            
           </div>
         </div>
       </section>
@@ -379,5 +377,6 @@
 
     <!-- Chemin absolu vers le JS -->
     <script src="/js/main.js"></script>
+    <script src="/js/about.js"></script>
   </body>
 </html>
